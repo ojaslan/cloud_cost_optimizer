@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-groq
+langchain-community
+langchain-core
+groq
+httpx
+python-dotenv
+pandas
+plotly
+pydantic
+requests
